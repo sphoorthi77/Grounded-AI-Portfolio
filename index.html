@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grounded AI Portfolio | Roopika Venkata Bhaskara Sphoorthi</title>
+  <meta name="description" content="Five AI projects by Roopika, including a Cognition Next'26 Hackathon Runner Up: a financial knowledge base for agents, a campus FAQ agent, a review summariser, a research brief generator and a workflow automation agent.">
+  <meta property="og:title" content="Grounded AI Portfolio | Roopika Venkata Bhaskara Sphoorthi">
+  <meta property="og:description" content="AI agents that show their sources: RAG, review analysis, research briefs and workflow automation.">
+  <meta name="theme-color" content="#0a0b12">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%237c5cff'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress"></div>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="#top" class="logo">Grounded AI <b>Portfolio</b></a>
+      <div class="nav-links" id="links">
+        <a href="#projects">Projects</a>
+        <a href="#demo">Live walkthrough</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle light and dark theme">☀️</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="intro">
+        <span class="welcome">Welcome</span>
+        <div class="name">Roopika Venkata Bhaskara Sphoorthi</div>
+        <div class="meta">3rd year at KJSIT, Sion</div>
+      </div>
+      <h1>AI agents that <span class="grad-text">show their sources.</span></h1>
+      <p class="lead">I build small, working AI projects that solve real problems and are documented honestly: what worked, what failed, and how it was measured.</p>
+      <div class="typed" id="typed" aria-live="off"></div>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Explore the 5 projects →</a>
+        <a class="btn ghost" href="#demo">See an agent decide</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-to="5">0</b><span>AI projects</span></div>
+        <div class="stat"><b data-to="8">0</b><span>approved PDFs in CampusFAQ</span></div>
+        <div class="stat"><b data-to="25">0</b><span>test questions, CampusFAQ</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="tag">// 01 projects</span>
+          <h2>Five projects, five kinds of trust</h2>
+          <p>Each project tackles a different way an AI tool can go wrong, from inventing facts to publishing without approval. Click a card to see the problem, the pipeline and the proof.</p>
+        </div>
+        <div class="banner reveal">
+          <div class="banner-top"><h3>My AI &amp; Technology Portfolio</h3><span class="badge">Portfolio</span></div>
+          <p class="banner-h">Building practical solutions with AI, Python &amp; Data Analytics.</p>
+          <p class="banner-p">A collection of projects demonstrating Generative AI, RAG, research automation and intelligent workflows.</p>
+          <div class="pills"><span class="pill blue">Generative AI</span><span class="pill blue">Python</span><span class="pill blue">Data Analytics</span></div>
+        </div>
+        <div class="filters reveal" id="filters"></div>
+        <div class="grid" id="grid"></div>
+        <p class="note art-note">Card visuals are illustrations of each project's interface, not screenshots. Open a project for details and the GitHub link.</p>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="tag">// 02 walkthrough</span>
+          <h2>Watch the evidence gate decide</h2>
+          <p>Pick a question and see how the CampusFAQ agent handles it, step by step.</p>
+        </div>
+        <div class="demo reveal">
+          <div class="panel">
+            <h3>Ask the agent</h3>
+            <div class="q-list" id="qList"></div>
+            <p class="note">This is an illustrated walkthrough of the agent's design, not a live model call. Real results are in the CampusFAQ repo.</p>
+          </div>
+          <div class="panel">
+            <h3>What happens inside</h3>
+            <ol class="steps" id="steps"></ol>
+            <div class="result" id="result"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="tag">// 03 approach</span>
+          <h2>How every project is documented</h2>
+          <p>A demo is not enough. Each project ships with the evidence that it works and the limits where it does not.</p>
+        </div>
+        <div class="approach">
+          <div class="ap reveal"><div class="ico">📝</div><h3>Short write-up</h3><p>The problem, the approach, what failed, and how it was measured.</p></div>
+          <div class="ap reveal"><div class="ico">✅</div><h3>Evidence of checking</h3><p>A small test set with the agent's right and wrong answers recorded, not just the good ones.</p></div>
+          <div class="ap reveal"><div class="ico">🛡️</div><h3>Responsible use</h3><p>No personal data in prompts, sources cited, and a human approval step before anything is published.</p></div>
+          <div class="ap reveal"><div class="ico">🎬</div><h3>Clear communication</h3><p>A short screen recording that explains each project in plain English.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="tag">// 04 about</span>
+          <h2>The person behind the agents</h2>
+        </div>
+        <div class="about reveal">
+          <div>
+            <p><strong>I'm a third-year B.Tech Information Technology student at K. J. Somaiya Institute of Technology, Mumbai.</strong> These projects grew out of the AI-agent practice exercises that followed the department's 17 October session.</p>
+            <p>I'm most interested in machine learning, visual computing and robotics, and I like projects where the system has to be trustworthy, not just impressive.</p>
+          </div>
+          <div class="panel">
+            <h3>Tools I work with</h3>
+            <div class="pills">
+              <span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">Pandas</span>
+              <span class="pill">PyMuPDF</span><span class="pill">BM25 retrieval</span><span class="pill">Groq API</span>
+              <span class="pill">RAG</span><span class="pill">HTML / CSS / JS</span><span class="pill">Git &amp; GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <h2>Want to see the code?</h2>
+          <p>Every project has its own repository with the README, tests and write-up. I'd love your feedback or a chat.</p>
+          <div class="cta" id="contactBtns"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Roopika Venkata Bhaskara Sphoorthi · Built with plain HTML, CSS and JavaScript</footer>
+
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal" id="modal"></div>
+  </div>
+
+  <script src="art.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
