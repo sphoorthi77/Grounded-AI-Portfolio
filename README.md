@@ -2,8 +2,7 @@
 
 **Five AI projects that show their sources, including a Cognition Next'26 Hackathon Runner Up.** A portfolio by Roopika Venkata Bhaskara Sphoorthi, third-year B.Tech Information Technology student at K. J. Somaiya Institute of Technology, Mumbai.
 
-**Live site:** https://sphoorthi77.github.io/grounded-ai-portfolio/
-
+**Live site:** https://sphoorthi77.github.io/Grounded-AI-Portfolio/
 ## The projects
 
 | # | Project | What it does | Stack | Repo |
