@@ -11,7 +11,7 @@ const CONFIG = {
   github: "https://github.com/sphoorthi77",
   // Fill these in and the buttons appear automatically. Leave "" to hide them.
   email: "sphoorthimrvb@gmail.com",
-  linkedin: "linkedin.com/in/roopika-venkata-bhaskara-sphoorthi-mallipudi-610b163a2",
+  linkedin: "https://www.linkedin.com/in/roopika-venkata-bhaskara-sphoorthi-mallipudi-610b163a2",
   Projects: [
     "Retrieval-augmented generation, with citations",
     "Agents that say \"I don't know.\"",
