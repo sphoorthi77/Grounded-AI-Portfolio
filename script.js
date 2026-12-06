@@ -110,6 +110,8 @@ const PROJECTS = [
     tags: ["analytics"],
     stack: ["Python", "FastAPI", "Pandas", "Groq API", "HTML/CSS/JS"],
     repo: "https://github.com/sphoorthi77/Review_summariser",
+    demo: "https://drive.google.com/drive/folders/1cLFzcxmHFidCtwjnLvpKE57hmTaMqJh_?usp=sharing",
+    demoLabel: "Demo video and report",
     problem: "Hundreds of reviews are too many to read one by one, and answering them well takes time. The goal is to surface what customers keep saying and speed up replies without letting an AI post anything on its own.",
     highlights: [
       ["Theme identification", "Reviews are grouped and consolidated into recurring themes."],
@@ -136,8 +138,11 @@ const PROJECTS = [
     title: "Research Brief Generator",
     short: "Builds a structured one-page research brief from gathered sources, so every claim can be traced back to where it came from.",
     tags: ["rag", "research"],
+     
     stack: ["Python", "Generative AI", "Document retrieval"],
     repo: "https://github.com/sphoorthi77/Research_Brief",
+    demo: "https://drive.google.com/drive/folders/1n1e4jMyPlqwRq3wBp3RTyz7oo2i5Iwuu?usp=sharing",
+    demoLabel: "Demo video and report",
     problem: "Quick market briefs are easy to write and hard to trust. This project is about source discipline: gather the information, structure it, and keep each figure linked to a citation so it can be fact-checked.",
     highlights: [
       ["Information gathering", "Collects relevant information and supporting sources."],
@@ -166,6 +171,8 @@ const PROJECTS = [
     tags: ["automation"],
     stack: ["Python", "Pandas", "Excel automation"],
     repo: "https://github.com/sphoorthi77/Smartflow-Workflow-Agent",
+    demo: "https://drive.google.com/drive/folders/1DPSJghStMQc-iTXs6taKmEPCIMwiL9fg?usp=sharing",
+    demoLabel: "Demo video and report",
     problem: "Repetitive spreadsheet checks eat hours and exceptions get missed. SmartFlow reads the data, applies the rules, and reports what needs a human's attention.",
     highlights: [
       ["Spreadsheet processing", "Reads and cleans tabular data with Pandas."],
