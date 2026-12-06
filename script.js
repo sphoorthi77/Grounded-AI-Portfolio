@@ -1,4 +1,4 @@
-
+/* Safety net: if any error stops this script, show every section instead of leaving the page blank */
 window.addEventListener("error", () => document.querySelectorAll(".reveal").forEach((e) => e.classList.add("in")));
 
 /* ============================================================
@@ -6,9 +6,10 @@ window.addEventListener("error", () => document.querySelectorAll(".reveal").forE
    Everything you are likely to edit is in CONFIG and PROJECTS.
    ============================================================ */
 
- name: "Roopika Venkata Bhaskara Sphoorthi Mallipudi",
+const CONFIG = {
+  name: "Roopika Venkata Bhaskara Sphoorthi Mallipudi",
   github: "https://github.com/sphoorthi77",
-
+  // Fill these in and the buttons appear automatically. Leave "" to hide them.
   email: "sphoorthimrvb@gmail.com",
   linkedin: "linkedin.com/in/roopika-venkata-bhaskara-sphoorthi-mallipudi-610b163a2",
   Projects: [
@@ -19,6 +20,16 @@ window.addEventListener("error", () => document.querySelectorAll(".reveal").forE
      "Smart Knowledge Base for Agents in Finacial Document"
   ],
 };
+
+/* Safe defaults: if you delete or rename anything in CONFIG, the site still works */
+const CFG = Object.assign({
+  name: "Roopika",
+  github: "https://github.com/sphoorthi77",
+  email: "",
+  linkedin: "",
+  roles: ["Retrieval-augmented generation, with citations", "Agents that say \"I don't know.\""],
+}, CONFIG);
+if (!Array.isArray(CFG.roles) || !CFG.roles.length) CFG.roles = ["Agents that show their sources"];
 
 const PROJECTS = [
   {
@@ -269,15 +280,15 @@ $$("section[id]").forEach((s) => spy.observe(s));
 /* ---------- typing line ---------- */
 (function typing() {
   const el = $("#typed");
-  if (reduceMotion) { el.textContent = CONFIG.roles[0]; return; }
+  if (reduceMotion) { el.textContent = CFG.roles[0]; return; }
   let r = 0, c = 0, del = false;
   (function tick() {
-    const word = CONFIG.roles[r];
+    const word = CFG.roles[r];
     c += del ? -1 : 1;
     el.textContent = word.slice(0, c);
     let wait = del ? 28 : 55;
     if (!del && c === word.length) { del = true; wait = 1700; }
-    else if (del && c === 0) { del = false; r = (r + 1) % CONFIG.roles.length; wait = 350; }
+    else if (del && c === 0) { del = false; r = (r + 1) % CFG.roles.length; wait = 350; }
     setTimeout(tick, wait);
   })();
 })();
@@ -425,9 +436,9 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay.
 (function contact() {
   const box = $("#contactBtns");
   const add = (href, label, cls) => box.insertAdjacentHTML("beforeend", `<a class="btn ${cls}" href="${href}" target="_blank" rel="noopener">${label}</a>`);
-  add(CONFIG.github, "GitHub ↗", "primary");
-  if (CONFIG.linkedin) add(CONFIG.linkedin, "LinkedIn ↗", "ghost");
-  if (CONFIG.email) add("mailto:" + CONFIG.email, "Email me", "ghost");
+  add(CFG.github, "GitHub ↗", "primary");
+  if (CFG.linkedin) add(CFG.linkedin, "LinkedIn ↗", "ghost");
+  if (CFG.email) add("mailto:" + CFG.email, "Email me", "ghost");
   $("#year").textContent = new Date().getFullYear();
 })();
 
